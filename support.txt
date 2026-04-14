@@ -1,0 +1,12 @@
+cd frontend 
+npm run start
+
+cd backend
+node server.js
+
+cd ai
+python api.py
+
+
+ken badelt wifi a3mil ipconfig bech ta5oo Adresse IPv4 de Carte réseau sans fil Wi-Fi
+w t7otooo fi frontend/config/config.tsx

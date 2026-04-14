@@ -1,0 +1,12 @@
+node_modules/
+.expo/
+.vs/
+build/
+.dart_tool/
+
+__pycache__/
+*.pyc
+*.pt
+*.h5
+
+*.log
